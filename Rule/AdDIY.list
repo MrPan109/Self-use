@@ -1,12 +1,12 @@
 # ================================
 # AdDIY - 合并广告拦截规则
 # ================================
-# 更新时间：2026-12-01 17:18:08 (UTC+8)
-# 规则总数：1012
+# 更新时间：2026-12-02 23:58:59 (UTC+8)
+# 规则总数：1011
 # 数据源：  2/2 成功
 # --------------------------------
 # 规则分布:
-#   DOMAIN           978条 (精确域名)
+#   DOMAIN           977条 (精确域名)
 #   DOMAIN-KEYWORD     4条 (域名关键词)
 #   DOMAIN-SUFFIX     14条 (域名后缀)
 #   DOMAIN-WILDCARD    1条 (域名通配符)
@@ -675,7 +675,6 @@ DOMAIN,p2pupdate.gamedl.qq.com
 DOMAIN,p2pupgrade.gamedl.qq.com
 DOMAIN,p3-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p3-lm.adkwai.com
-DOMAIN,p3-tt.byteimg.com
 DOMAIN,p4-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p6-be-pack-sign.pglstatp-toutiao.com
